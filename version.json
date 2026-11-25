@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.0",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v1.0.0/Forge.exe",
-    "sha256":  "4fe72ddc9b1e423f868d4cc001ff915142a964abe08b6d126bf5fc1285bc5fb1",
-    "notes":  "Primeira versão pública do Forge: licença, atualização automática e Dashboard com a assinatura."
+    "version":  "1.0.1",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v1.0.1/Forge.exe",
+    "sha256":  "d6ac26e879dd8d70f61d64382fad5f5246b8eb64786a54c6bcb5051ae9b7066a",
+    "notes":  "Proteção extra: o Forge confere a própria integridade ao abrir e não abre se o código tiver sido alterado."
 }
