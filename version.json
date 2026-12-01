@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.2",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v1.0.2/Forge.exe",
-    "sha256":  "64134544cbfe4c6fbc9ee24db8ebee7883093387622a3f4e8c8c27af250729e5",
-    "notes":  "Novidades da versão 1.0.2:\n• Studio IA: novo motor Hermes (para quem usa o Hermes Agent no PC, inclusive com modelo local).\n• Codex: se o modelo padrão não estiver disponível na sua conta, o app usa outro da lista em vez de dar erro.\n• Claude: aviso claro, em português, quando o login do Claude Code expirou (e como resolver).\n• Proxy do canal: SOCKS5 voltou a funcionar, novo seletor de tipo (Automático, HTTP ou SOCKS5) e o botão Testar descobre o tipo sozinho."
+    "version":  "1.0.3",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v1.0.3/Forge.exe",
+    "sha256":  "548a90466cc0e95d2a89cbbdf8d3cb9483d7f6e5d0b557b7b1712ce4666f60e7",
+    "notes":  ""
 }
