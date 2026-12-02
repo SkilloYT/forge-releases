@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.5",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v1.0.5/Forge.exe",
-    "sha256":  "abd2a2e26192ef8145dabac4721ee4804719017929377d90be11341ddbe15a9e",
-    "notes":  "A versão instalada agora aparece ao lado do nome Forge, com o aviso Atualizado ou Atualizar. Clique em Atualizar para baixar a versão nova."
+    "version":  "1.0.6",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v1.0.6/Forge.exe",
+    "sha256":  "dcdea21acfc97b7d553c4902033c4812e9bfefe984d8ad32cef88e1a1a2409f1",
+    "notes":  "O Forge agora abre sem canais de exemplo: cada usuário começa do zero com os próprios canais. Os dois canais de exemplo das versões anteriores são removidos sozinhos, e os canais que você criou continuam."
 }
