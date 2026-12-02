@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.6",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v1.0.6/Forge.exe",
-    "sha256":  "dcdea21acfc97b7d553c4902033c4812e9bfefe984d8ad32cef88e1a1a2409f1",
-    "notes":  "O Forge agora abre sem canais de exemplo: cada usuário começa do zero com os próprios canais. Os dois canais de exemplo das versões anteriores são removidos sozinhos, e os canais que você criou continuam."
+    "version":  "1.0.7",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v1.0.7/Forge.exe",
+    "sha256":  "956a5049b10e1de23133353da5ca3234833dd54b785c50d1e031182e303289d6",
+    "notes":  "Seus dados (canais, chaves de API, contas e chats) agora ficam protegidos: o Forge abre uma vez só e guarda uma cópia de segurança que se restaura sozinha."
 }
