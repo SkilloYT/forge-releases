@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.4",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v1.0.4/Forge.exe",
-    "sha256":  "f4c1f4cd6d457299254ee5fdfd0f270ad73427961049285450e77d771d04bb8a",
-    "notes":  "30 idiomas na busca, na modelagem de canais e nas criações: agora com hindi, árabe, russo, indonésio, coreano, turco, vietnamita, chinês, bengali, urdu, tailandês, filipino, polonês, holandês, ucraniano, persa, malaio, tâmil, telugu, marathi, romeno, grego e sueco. Também: card do programa de afiliados na barra lateral."
+    "version":  "1.0.5",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v1.0.5/Forge.exe",
+    "sha256":  "abd2a2e26192ef8145dabac4721ee4804719017929377d90be11341ddbe15a9e",
+    "notes":  "A versão instalada agora aparece ao lado do nome Forge, com o aviso Atualizado ou Atualizar. Clique em Atualizar para baixar a versão nova."
 }
