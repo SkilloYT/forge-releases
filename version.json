@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.9",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v1.0.9/Forge.exe",
-    "sha256":  "eb1338615449472d2bfb92a3176c4361bbbd225e9bea3d46a1cb14dcfbf98b1a",
-    "notes":  "Busca de vídeos parecidos com um link muito mais certeira: o Forge faz pesquisas curtas a partir do título e das hashtags do vídeo e junta os resultados do mesmo assunto."
+    "version":  "1.0.10",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v1.0.10/Forge.exe",
+    "sha256":  "a4f3a4e11ffa4c6ccdf924644fb31a64656e07fa643277929ad3da2e7a3a77da",
+    "notes":  "Ideias guardadas: na Esteira de conteúdo, guarde as ideias que quiser (uma ou todas) e use depois pelo novo cartão \u0027Ideias guardadas\u0027 na página do canal. Tempo do roteiro livre: digite de 1 a 240 minutos."
 }
