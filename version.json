@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.10",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v1.0.10/Forge.exe",
-    "sha256":  "a4f3a4e11ffa4c6ccdf924644fb31a64656e07fa643277929ad3da2e7a3a77da",
-    "notes":  "Ideias guardadas: na Esteira de conteúdo, guarde as ideias que quiser (uma ou todas) e use depois pelo novo cartão \u0027Ideias guardadas\u0027 na página do canal. Tempo do roteiro livre: digite de 1 a 240 minutos."
+    "version":  "1.0.11",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v1.0.11/Forge.exe",
+    "sha256":  "6e308f1d937bb69fedfabc5319d9ffb6e02c04c7a8a92a832252b0f30853dfea",
+    "notes":  "Busca de imagens na web sempre sobre o assunto do vídeo, com consultas simples. Botões Thumb (Codex) e Thumb (Flow) criam o prompt da thumbnail sozinhos a partir das thumbs e do estudo dos canais de referência e do roteiro, com opção de já gerar a imagem."
 }
