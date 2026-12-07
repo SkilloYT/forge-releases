@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.11",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v1.0.11/Forge.exe",
-    "sha256":  "6e308f1d937bb69fedfabc5319d9ffb6e02c04c7a8a92a832252b0f30853dfea",
-    "notes":  "Busca de imagens na web sempre sobre o assunto do vídeo, com consultas simples. Botões Thumb (Codex) e Thumb (Flow) criam o prompt da thumbnail sozinhos a partir das thumbs e do estudo dos canais de referência e do roteiro, com opção de já gerar a imagem."
+    "version":  "2.0.0",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v2.0.0/Forge.exe",
+    "sha256":  "2c29fcc81bd75b411981d33d34dc5df5a9d41403551286e5ae6fcb7476353717",
+    "notes":  "Forge 2.0: editor de vídeo próprio (Forge Studio) com linha do tempo, legendas presas à voz, transições, efeitos, Direção IA e exportação em segundo plano. Hub 1000+ Vozes: mais de mil vozes no seu PC, sem chave de API e sem limite de geração diária, inclusive clonagem de voz e mistura de vozes. Seus dados, licença e logins continuam como estão."
 }
