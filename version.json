@@ -1,6 +1,6 @@
 {
-    "version":  "2.0.0",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v2.0.0/Forge.exe",
-    "sha256":  "2c29fcc81bd75b411981d33d34dc5df5a9d41403551286e5ae6fcb7476353717",
-    "notes":  "Forge 2.0: editor de vídeo próprio (Forge Studio) com linha do tempo, legendas presas à voz, transições, efeitos, Direção IA e exportação em segundo plano. Hub 1000+ Vozes: mais de mil vozes no seu PC, sem chave de API e sem limite de geração diária, inclusive clonagem de voz e mistura de vozes. Seus dados, licença e logins continuam como estão."
+    "version":  "2.0.1",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v2.0.1/Forge.exe",
+    "sha256":  "a51ceb9ba423b656d449392be5fd1d782b4b9a1bdf4eaed12b0ed9f461b6a3df",
+    "notes":  "Forge 2.0: editor de vídeo próprio (Forge Studio) e Hub 1000+ Vozes, sem limite de geração diária, inclusive clonagem de voz. Os dois estão em fase beta: na primeira abertura o Forge mostra um aviso explicando isso. Seus dados, licença e logins continuam como estão."
 }
