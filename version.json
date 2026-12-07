@@ -1,6 +1,6 @@
 {
-    "version":  "2.0.1",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v2.0.1/Forge.exe",
-    "sha256":  "a51ceb9ba423b656d449392be5fd1d782b4b9a1bdf4eaed12b0ed9f461b6a3df",
-    "notes":  "Forge 2.0: editor de vídeo próprio (Forge Studio) e Hub 1000+ Vozes, sem limite de geração diária, inclusive clonagem de voz. Os dois estão em fase beta: na primeira abertura o Forge mostra um aviso explicando isso. Seus dados, licença e logins continuam como estão."
+    "version":  "2.0.2",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v2.0.2/Forge.exe",
+    "sha256":  "12b13d61d0efc70782d950edf147db198350d3be74111c73f28a41c8586aed38",
+    "notes":  "Forge 2.0.2: chegou o Raio-X de Monetização, no menu lateral. Ele lê os últimos 30 vídeos do canal (títulos, thumbs, roteiros, descrições, tags e durações) e aponta o que pode ser visto como conteúdo repetitivo pelo YouTube. Entrega uma nota, um laudo completo da IA, uma checklist de padrões conhecidos e uma comparação com outros canais do mesmo nicho. Também analisa canais de terceiros pelo link ou @handle e diz se servem de referência para os seus. As análises podem ser salvas e abertas depois. Além disso, o Forge agora encontra sozinho o Claude, o Codex e outras IAs de linha de comando instaladas no PC (Configurações gerais \u003e IAs instaladas no PC). Seus dados, licença e logins continuam como estão."
 }
