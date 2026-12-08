@@ -1,6 +1,6 @@
 {
-    "version":  "2.0.6",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v2.0.6/Forge.exe",
-    "sha256":  "85bca678384843708e49f9824122c949453c897da1087398c88fa65518f6d2d8",
-    "notes":  "Forge 2.0.6: correção no Google Flow e Nano Banana 3. O Flow mudou a barra de comando e colocou o botão do Agente ao lado do seletor de Imagem/Vídeo; o motor clicava no botão errado e não ajustava modelo, proporção e quantidade. Isso foi corrigido, e a proporção (que virou uma lista) também é escolhida certo de novo, nos modos Imagem e Vídeo. O novo Nano Banana 3 já pode ser escolhido em Configurações gerais \u003e Modelo; se ele ainda não estiver liberado na sua conta do Flow, o Forge usa o Nano Banana 2.1 sem travar a cena. Seus dados, licença e logins continuam como estão."
+    "version":  "2.0.7",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v2.0.7/Forge.exe",
+    "sha256":  "b39a5b01f9ad0afbc1840b7b6c593ab21620531284ea6ef24c81b417fe41395b",
+    "notes":  "Forge 2.0.7: novidades no Forge Studio (editor). Agora cada projeto que você abre vira uma aba na barra de cima, como no navegador: é só clicar para trocar de projeto (o atual é salvo antes) e no × para fechar a aba, sem apagar nada. Também entrou o botão “🗑 Excluir”, ao lado de Versões: ele manda o projeto para a Lixeira do Windows, de onde dá para restaurar. Em projetos de vídeo do canal, só a edição do Studio é excluída; a pasta do vídeo (narração, imagens e render) continua no PC. Seus dados, licença e logins continuam como estão."
 }
