@@ -1,6 +1,6 @@
 {
-    "version":  "2.0.7",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v2.0.7/Forge.exe",
-    "sha256":  "b39a5b01f9ad0afbc1840b7b6c593ab21620531284ea6ef24c81b417fe41395b",
-    "notes":  "Forge 2.0.7: novidades no Forge Studio (editor). Agora cada projeto que você abre vira uma aba na barra de cima, como no navegador: é só clicar para trocar de projeto (o atual é salvo antes) e no × para fechar a aba, sem apagar nada. Também entrou o botão “🗑 Excluir”, ao lado de Versões: ele manda o projeto para a Lixeira do Windows, de onde dá para restaurar. Em projetos de vídeo do canal, só a edição do Studio é excluída; a pasta do vídeo (narração, imagens e render) continua no PC. Seus dados, licença e logins continuam como estão."
+    "version":  "2.0.8",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v2.0.8/Forge.exe",
+    "sha256":  "b5362cebdb9b0b255e3fa9f535cc079cb352e2f30efc6f40fd3c4bab93275fd7",
+    "notes":  "Forge 2.0.8: melhorias no Forge Studio (editor). Agora dá para ver o vídeo em tela cheia: é só clicar em “⛶ Tela cheia” no player (Esc para sair), com os controles de play e tempo embaixo. Também ficou mais simples abrir um vídeo do canal: se você criar um projeto novo e logo em seguida escolher um vídeo do canal, o vídeo entra na mesma aba, sem sobrar um projeto vazio. Na janela do “＋ Novo” há um atalho direto para “📂 Abrir Vídeo do Canal”. Seus dados, licença e logins continuam como estão."
 }
