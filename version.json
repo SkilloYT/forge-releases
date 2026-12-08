@@ -1,6 +1,6 @@
 {
-    "version":  "2.0.4",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v2.0.4/Forge.exe",
-    "sha256":  "6222698a6b8de599c2dce76b635b057bbfc7fdc0ab3ca9aabf5a58cf39f66a65",
-    "notes":  "Forge 2.0.4: correções nas contas do Google Flow. O plano de cada conta (PRO, ULTRA) agora é atualizado a cada verificação; antes o app podia continuar mostrando o plano antigo. Ao adicionar uma conta a partir de um perfil do Chrome, se o Chrome estiver aberto ou o Google recusar o login copiado, o Forge abre sozinho a janela do Flow para você entrar, e o status vira “conectada” sozinho. Depois de atualizar, clique em “Verificar conexão das contas” para ver o plano certo. Seus dados, licença e logins continuam como estão."
+    "version":  "2.0.5",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v2.0.5/Forge.exe",
+    "sha256":  "3e39cd86cd7969d9ec935a984c867a8aeab38dc58d851d27fa9bd6263d3a7729",
+    "notes":  "Forge 2.0.5: ajustes no Google Flow. O motor agora desliga sozinho o Agente do Flow (o novo botão com o ícone de faísca) antes de cada cena, para que as configurações do app sejam seguidas. Quando o Flow abre um aviso de novidades por cima da página, o motor recarrega a página para ele sumir. O plano de cada conta (PRO, ULTRA) voltou a aparecer, agora junto com os créditos restantes. Ao conectar contas, o Forge não abre mais janelas de login sozinho: se uma conta ficar desconectada, clique em “Entrar no Flow” nela. Depois de atualizar, clique em “Verificar conexão das contas”. Seus dados, licença e logins continuam como estão."
 }
