@@ -1,6 +1,6 @@
 {
-    "version":  "2.0.5",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v2.0.5/Forge.exe",
-    "sha256":  "3e39cd86cd7969d9ec935a984c867a8aeab38dc58d851d27fa9bd6263d3a7729",
-    "notes":  "Forge 2.0.5: ajustes no Google Flow. O motor agora desliga sozinho o Agente do Flow (o novo botão com o ícone de faísca) antes de cada cena, para que as configurações do app sejam seguidas. Quando o Flow abre um aviso de novidades por cima da página, o motor recarrega a página para ele sumir. O plano de cada conta (PRO, ULTRA) voltou a aparecer, agora junto com os créditos restantes. Ao conectar contas, o Forge não abre mais janelas de login sozinho: se uma conta ficar desconectada, clique em “Entrar no Flow” nela. Depois de atualizar, clique em “Verificar conexão das contas”. Seus dados, licença e logins continuam como estão."
+    "version":  "2.0.6",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v2.0.6/Forge.exe",
+    "sha256":  "85bca678384843708e49f9824122c949453c897da1087398c88fa65518f6d2d8",
+    "notes":  "Forge 2.0.6: correção no Google Flow e Nano Banana 3. O Flow mudou a barra de comando e colocou o botão do Agente ao lado do seletor de Imagem/Vídeo; o motor clicava no botão errado e não ajustava modelo, proporção e quantidade. Isso foi corrigido, e a proporção (que virou uma lista) também é escolhida certo de novo, nos modos Imagem e Vídeo. O novo Nano Banana 3 já pode ser escolhido em Configurações gerais \u003e Modelo; se ele ainda não estiver liberado na sua conta do Flow, o Forge usa o Nano Banana 2.1 sem travar a cena. Seus dados, licença e logins continuam como estão."
 }
