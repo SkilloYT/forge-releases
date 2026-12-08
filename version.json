@@ -1,6 +1,6 @@
 {
-    "version":  "2.0.2",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v2.0.2/Forge.exe",
-    "sha256":  "12b13d61d0efc70782d950edf147db198350d3be74111c73f28a41c8586aed38",
-    "notes":  "Forge 2.0.2: chegou o Raio-X de Monetização, no menu lateral. Ele lê os últimos 30 vídeos do canal (títulos, thumbs, roteiros, descrições, tags e durações) e aponta o que pode ser visto como conteúdo repetitivo pelo YouTube. Entrega uma nota, um laudo completo da IA, uma checklist de padrões conhecidos e uma comparação com outros canais do mesmo nicho. Também analisa canais de terceiros pelo link ou @handle e diz se servem de referência para os seus. As análises podem ser salvas e abertas depois. Além disso, o Forge agora encontra sozinho o Claude, o Codex e outras IAs de linha de comando instaladas no PC (Configurações gerais \u003e IAs instaladas no PC). Seus dados, licença e logins continuam como estão."
+    "version":  "2.0.3",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v2.0.3/Forge.exe",
+    "sha256":  "9dd9dad87745a30eed1ec588c6080e1d45e25f151a4722f7f8749a02278626a9",
+    "notes":  "Forge 2.0.3: o Forge ganhou a cara dele. O tema visual Forge (carvão e brasa, as mesmas cores do site) agora é o tema padrão do app e vale também dentro do Forge Studio. Quem já tinha escolhido um tema continua com o seu; o visual antigo, azul e violeta, continua disponível como \"Clássico\" em Tema visual. No Studio, botões, timeline, onda do áudio e guias do player seguem o tema escolhido. Seus dados, licença e logins continuam como estão."
 }
