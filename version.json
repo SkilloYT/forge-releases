@@ -1,6 +1,6 @@
 {
-    "version":  "2.0.9",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v2.0.9/Forge.exe",
-    "sha256":  "3b4698a8b5156951ec63ea1c96afcfd99fc593c64ece3c4f7d48eab1803ca404",
-    "notes":  "Novo botão para recolher e mostrar a barra lateral: em notebooks, clique em « ao lado da versão para deixar só os ícones e ganhar espaço na tela; » abre de novo. O Forge lembra a sua escolha."
+    "version":  "2.0.10",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v2.0.10/Forge.exe",
+    "sha256":  "8526e1170c0da78703209c8858a8fdb1e6da6ffb78e505bde4162450bd4f57df",
+    "notes":  "Forge 2.0.10: correção na abertura do Studio do Remotion. Se a instalação do projeto ficou incompleta (erros \"npm install falhou\" ou \"could not determine executable to run\"), o Forge agora percebe, termina a instalação sozinho e abre o Studio; o mesmo vale para o render e a fila. Clicar várias vezes no botão não inicia mais instalações repetidas. No Forge Studio (editor), os vídeos importados agora tocam com som na prévia, dá para ajustar o volume do vídeo, e o novo botão \"Extrair áudio para faixa separada\" põe o som do vídeo numa faixa só dele. Seus dados, licença e logins continuam como estão."
 }
