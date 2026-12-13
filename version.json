@@ -1,6 +1,6 @@
 {
-    "version":  "2.0.10",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v2.0.10/Forge.exe",
-    "sha256":  "8526e1170c0da78703209c8858a8fdb1e6da6ffb78e505bde4162450bd4f57df",
-    "notes":  "Forge 2.0.10: correção na abertura do Studio do Remotion. Se a instalação do projeto ficou incompleta (erros \"npm install falhou\" ou \"could not determine executable to run\"), o Forge agora percebe, termina a instalação sozinho e abre o Studio; o mesmo vale para o render e a fila. Clicar várias vezes no botão não inicia mais instalações repetidas. No Forge Studio (editor), os vídeos importados agora tocam com som na prévia, dá para ajustar o volume do vídeo, e o novo botão \"Extrair áudio para faixa separada\" põe o som do vídeo numa faixa só dele. Seus dados, licença e logins continuam como estão."
+    "version":  "2.0.11",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v2.0.11/Forge.exe",
+    "sha256":  "f48da444f75a63c652a816f4d7dbc6032cb8adea64a4e5ef5342061cfcd8cca5",
+    "notes":  "Forge 2.0.11: o Forge agora narra com o Voice Studio, o programa de vozes que roda no seu PC, de graça e sem chave de API. Com o Voice Studio aberto, abra 🎙 \u003e aba \"🖥 Voice Studio (no PC)\", escolha a voz e clique em \"Usar neste canal\". Dá para narrar pelo botão do canal, pelo chat, pelo Texto livre ou pela fila automática (⚙ Configurações \u003e Gerar o áudio \u003e Voice Studio). Sai o MP3 e as 3 legendas, como nas outras vozes. A geração no PC é mais lenta que as vozes por API e o Voice Studio precisa ficar aberto até terminar. Seus dados, licença e logins continuam como estão."
 }
