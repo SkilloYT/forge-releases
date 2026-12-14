@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.0",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.0.0/Forge.exe",
-    "sha256":  "d4a193f83f2d94dffb50c3b004165d5433d13ac7983a636527a79003dfb96cfa",
-    "notes":  "Forge 3.0: visual totalmente novo. Janelas de vidro, tipografia mais limpa, busca rápida com Ctrl+K para abrir qualquer tela, canal ou comando, barra de cima com o uso de GPU, CPU e memória em tempo real, temas novos (o visual laranja de antes continua no botão Aparência) e Ctrl+B para recolher a barra lateral. Os botões de fechar, minimizar e maximizar agora são as 3 bolinhas no canto superior esquerdo. Sua licença, canais, chaves e logins continuam todos lá."
+    "version":  "3.0.1",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.0.1/Forge.exe",
+    "sha256":  "4cba033eb93182a9e3ffdba155df0aaeee2f2759af4c8d9a2b246e8b8ed20d6c",
+    "notes":  "Correção de bugs visuais."
 }
