@@ -1,6 +1,6 @@
 {
-    "version":  "2.0.11",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v2.0.11/Forge.exe",
-    "sha256":  "f48da444f75a63c652a816f4d7dbc6032cb8adea64a4e5ef5342061cfcd8cca5",
-    "notes":  "Forge 2.0.11: o Forge agora narra com o Voice Studio, o programa de vozes que roda no seu PC, de graça e sem chave de API. Com o Voice Studio aberto, abra 🎙 \u003e aba \"🖥 Voice Studio (no PC)\", escolha a voz e clique em \"Usar neste canal\". Dá para narrar pelo botão do canal, pelo chat, pelo Texto livre ou pela fila automática (⚙ Configurações \u003e Gerar o áudio \u003e Voice Studio). Sai o MP3 e as 3 legendas, como nas outras vozes. A geração no PC é mais lenta que as vozes por API e o Voice Studio precisa ficar aberto até terminar. Seus dados, licença e logins continuam como estão."
+    "version":  "3.0.0",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.0.0/Forge.exe",
+    "sha256":  "d4a193f83f2d94dffb50c3b004165d5433d13ac7983a636527a79003dfb96cfa",
+    "notes":  "Forge 3.0: visual totalmente novo. Janelas de vidro, tipografia mais limpa, busca rápida com Ctrl+K para abrir qualquer tela, canal ou comando, barra de cima com o uso de GPU, CPU e memória em tempo real, temas novos (o visual laranja de antes continua no botão Aparência) e Ctrl+B para recolher a barra lateral. Os botões de fechar, minimizar e maximizar agora são as 3 bolinhas no canto superior esquerdo. Sua licença, canais, chaves e logins continuam todos lá."
 }
