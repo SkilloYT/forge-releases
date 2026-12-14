@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.1",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.0.1/Forge.exe",
-    "sha256":  "4cba033eb93182a9e3ffdba155df0aaeee2f2759af4c8d9a2b246e8b8ed20d6c",
-    "notes":  "Correção de bugs visuais."
+    "version":  "3.0.2",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.0.2/Forge.exe",
+    "sha256":  "6935fc9008a2c2af31ca65cdefa0bad01b304382a5567f5852b7ae7abc87246f",
+    "notes":  "Corrigido o erro \"Skill não copiada\" (EPERM) ao criar canal com skills instaladas como atalho de pasta: agora a skill é copiada inteira para a pasta do canal."
 }
