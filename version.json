@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.2",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.0.2/Forge.exe",
-    "sha256":  "6935fc9008a2c2af31ca65cdefa0bad01b304382a5567f5852b7ae7abc87246f",
-    "notes":  "Corrigido o erro \"Skill não copiada\" (EPERM) ao criar canal com skills instaladas como atalho de pasta: agora a skill é copiada inteira para a pasta do canal."
+    "version":  "3.0.3",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.0.3/Forge.exe",
+    "sha256":  "c0a9a859369d5a87414defe0d2f722a191ce9f2319436d7ca9819fc09592ac4e",
+    "notes":  "Esteira: o vídeo entra na esteira ao escolher o título, roteiro sem texto da IA e Thumbnail antes do Render. Thumbs: 3 modelos, escolha de capa e A/B ao terminar, botões Gerar de novo e Novo prompt. Google Flow: funciona com a tela nova e as imagens chegam em PNG. Chat: botão Conta do Claude para trocar de conta. Voz: pula chave do Google sem crédito, botão Desmarcar em todos os motores e o chat respeita o motor e a voz pedidos (inclusive as vozes grátis do Hub)."
 }
