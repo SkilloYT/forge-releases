@@ -1,6 +1,6 @@
 {
-    "version":  "3.1.0",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.1.0/Forge.exe",
-    "sha256":  "78a9c7883736318d3c9d345dfae1792735b620406d725e2ca6c056ff1832623e",
-    "notes":  "Sua Cidade: seus canais viram uma cidade em pixel art, com casa e equipe para cada canal, conversa com os funcionários, aprovações, rotinas de trabalho e Auditor antes de narrar e renderizar. Motor de IA por função e seletor de esforço no Claude e no Codex. Canal Longo, Shorts ou Híbrido, Google Flow em 9:16 e cards de Shorts na vertical. Seletor de thumbs com a imagem inteira. Narração só com a fala do roteiro e vozes do Hub mais estáveis. Forge Studio: tirar transições, animações e efeitos, barra do player ajustada e prévias na timeline. Postador com todos os canais, conexão do Google direto por lá e só vídeos públicos na sincronização. Excluir vídeos em massa e renomear a pasta junto com o canal. Licença, canais, chaves e logins continuam no lugar."
+    "version":  "3.1.1",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.1.1/Forge.exe",
+    "sha256":  "2c5d8e9cf7bc9c3bad2fa71d195f3adbf1f4a8bc646c0bfe9dead3b8dbd1d056",
+    "notes":  "Correção importante: o Forge não renderiza mais nada sem a sua ordem. Ao pedir para montar um vídeo, a IA entrega o projeto editável em Remotion ou HyperFrames para você conferir no Studio, e o render só começa quando você pedir no chat ou clicar no botão. O Forge Studio também não renderiza mais trechos sozinho. Licença, canais, chaves e logins continuam no lugar."
 }
