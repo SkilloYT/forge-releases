@@ -1,6 +1,6 @@
 {
-    "version":  "3.1.4",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.1.4/Forge.exe",
-    "sha256":  "251952ceb03a25f7ff2319380a90342479a4db88eedffa63e8bb55435892dd0d",
-    "notes":  "Trilha: as duas versões da música agora são baixadas direto na pasta de trilhas do vídeo (05_assets/trilha_sonora), sem passar pela pasta Downloads."
+    "version":  "3.1.5",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.1.5/Forge.exe",
+    "sha256":  "6e0387b04e517e5eddb4a1c6a10ae4839d0bd8ff1709bca7951deb3b31374abe",
+    "notes":  "Trilha: a pasta das músicas do vídeo agora se chama 05_assets/Trilha_Sonora."
 }
