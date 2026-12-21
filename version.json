@@ -1,6 +1,6 @@
 {
-    "version":  "3.1.7",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.1.7/Forge.exe",
-    "sha256":  "0546d32e775b636fc3ad061ff5bd3f86ee3ee76536d481a1d7dcc9a44de8bd03",
-    "notes":  "Studio: novo botão \u0027Atualizar o vídeo do Remotion\u0027 traz a versão nova da prévia e substitui a antiga."
+    "version":  "3.1.8",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.1.8/Forge.exe",
+    "sha256":  "a5798c9021789a2a8c60332e7979c54832f6e29db949e06284af5c5fb236743a",
+    "notes":  "Marketing e Vendas na Vila: dois profissionais novos em cada canal criam o plano de marketing e o plano de vendas do infoproduto. Os planos aparecem no card de Ideias de infoprodutos (Criar plano / Ver / Conversar na Vila) e o que é feito na Vila vai para o canal."
 }
