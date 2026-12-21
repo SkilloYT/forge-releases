@@ -1,6 +1,6 @@
 {
-    "version":  "3.1.1",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.1.1/Forge.exe",
-    "sha256":  "2c5d8e9cf7bc9c3bad2fa71d195f3adbf1f4a8bc646c0bfe9dead3b8dbd1d056",
-    "notes":  "Correção importante: o Forge não renderiza mais nada sem a sua ordem. Ao pedir para montar um vídeo, a IA entrega o projeto editável em Remotion ou HyperFrames para você conferir no Studio, e o render só começa quando você pedir no chat ou clicar no botão. O Forge Studio também não renderiza mais trechos sozinho. Licença, canais, chaves e logins continuam no lugar."
+    "version":  "3.1.2",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.1.2/Forge.exe",
+    "sha256":  "21fa17725b1a7ad26758c0ae2cd95c2153620a81984c42978aad98e4f0c52d67",
+    "notes":  "Trilha: a IA escreve o prompt da música pelo roteiro do vídeo; o Flow Music abre na conta escolhida, envia o prompt e baixa as duas versões em MP3 para a pasta do vídeo. Forge Studio: botão \"Trazer o vídeo do Remotion\" (prévia local, sem custo), aceita projeto de composição única. Postador: títulos gerados sozinhos, 5 por fórmula estudada nos canais de referência; thumbs geradas ao clicar no card (vertical em Shorts); a thumb é reenviada depois que o YouTube termina de processar. Cidade: o funcionário continua trabalhando até o fim da tarefa do chat."
 }
