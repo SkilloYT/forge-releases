@@ -1,6 +1,6 @@
 {
-    "version":  "3.1.2",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.1.2/Forge.exe",
-    "sha256":  "21fa17725b1a7ad26758c0ae2cd95c2153620a81984c42978aad98e4f0c52d67",
-    "notes":  "Trilha: a IA escreve o prompt da música pelo roteiro do vídeo; o Flow Music abre na conta escolhida, envia o prompt e baixa as duas versões em MP3 para a pasta do vídeo. Forge Studio: botão \"Trazer o vídeo do Remotion\" (prévia local, sem custo), aceita projeto de composição única. Postador: títulos gerados sozinhos, 5 por fórmula estudada nos canais de referência; thumbs geradas ao clicar no card (vertical em Shorts); a thumb é reenviada depois que o YouTube termina de processar. Cidade: o funcionário continua trabalhando até o fim da tarefa do chat."
+    "version":  "3.1.3",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.1.3/Forge.exe",
+    "sha256":  "9948f7944e6e8449fdcd870e5b2184d58e4b3d8addac70385e635826fb7399b6",
+    "notes":  "Trilha: baixa só as duas versões novas da música (não pega mais as antigas do chat nem da Biblioteca), não toca a música ao abrir o menu e fecha o Flow Music quando as duas chegam na pasta do vídeo."
 }
