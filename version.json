@@ -1,6 +1,6 @@
 {
-    "version":  "3.1.3",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.1.3/Forge.exe",
-    "sha256":  "9948f7944e6e8449fdcd870e5b2184d58e4b3d8addac70385e635826fb7399b6",
-    "notes":  "Trilha: baixa só as duas versões novas da música (não pega mais as antigas do chat nem da Biblioteca), não toca a música ao abrir o menu e fecha o Flow Music quando as duas chegam na pasta do vídeo."
+    "version":  "3.1.4",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.1.4/Forge.exe",
+    "sha256":  "251952ceb03a25f7ff2319380a90342479a4db88eedffa63e8bb55435892dd0d",
+    "notes":  "Trilha: as duas versões da música agora são baixadas direto na pasta de trilhas do vídeo (05_assets/trilha_sonora), sem passar pela pasta Downloads."
 }
