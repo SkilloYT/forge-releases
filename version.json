@@ -1,6 +1,6 @@
 {
-    "version":  "3.1.6",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.1.6/Forge.exe",
-    "sha256":  "a3bdac05289b1b47724c20fde451fb93b8a7ad11a3ac8a3298ff088d43a25934",
-    "notes":  "Trilha: a pasta Trilha_Sonora agora fica direto na pasta do vídeo (ao lado de 08_publicacao)."
+    "version":  "3.1.7",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.1.7/Forge.exe",
+    "sha256":  "0546d32e775b636fc3ad061ff5bd3f86ee3ee76536d481a1d7dcc9a44de8bd03",
+    "notes":  "Studio: novo botão \u0027Atualizar o vídeo do Remotion\u0027 traz a versão nova da prévia e substitui a antiga."
 }
