@@ -1,6 +1,6 @@
 {
-    "version":  "3.1.10",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.1.10/Forge.exe",
-    "sha256":  "15992fb2e3aee835b760c0d8ce1a2ef25421b9ead7cc96c65eec74bc17949e71",
-    "notes":  "Pesquisa na internet: no modo agente, Claude, Codex e OpenCode agora pesquisam e abrem páginas para conferir fatos. Studio Remotion: o painel abre o vídeo em que o chat está trabalhando e abre sozinho quando o projeto fica pronto. Capa do card: publicar não troca mais a capa escolhida por uma imagem cinza. Hermes: correção para abrir nas versões novas."
+    "version":  "3.1.11",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.1.11/Forge.exe",
+    "sha256":  "7fac845cca7593e110013c12efe2f76f3b534128a3f16d660e7b892a058bd36a",
+    "notes":  "Menu na ordem do fluxo de trabalho: Visão geral, Pesquisar, Produzir, Publicar e vender. O Studio IA subiu para o bloco Produzir e o Postador foi para o final. Cards: não balançam mais ao passar o mouse, só dão um leve zoom."
 }
