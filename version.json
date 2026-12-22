@@ -1,6 +1,6 @@
 {
-    "version":  "3.1.8",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.1.8/Forge.exe",
-    "sha256":  "a5798c9021789a2a8c60332e7979c54832f6e29db949e06284af5c5fb236743a",
-    "notes":  "Marketing e Vendas na Vila: dois profissionais novos em cada canal criam o plano de marketing e o plano de vendas do infoproduto. Os planos aparecem no card de Ideias de infoprodutos (Criar plano / Ver / Conversar na Vila) e o que é feito na Vila vai para o canal."
+    "version":  "3.1.9",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.1.9/Forge.exe",
+    "sha256":  "61cfb0a629b149da907cdb6cb39b3a5acceceb8a783cbeab264d517efdd9b12d",
+    "notes":  "Novo modelo Claude Opus 5.6 disponível na lista de modelos do motor Claude."
 }
