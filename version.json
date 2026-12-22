@@ -1,6 +1,6 @@
 {
-    "version":  "3.1.12",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.1.12/Forge.exe",
-    "sha256":  "4d5f5c307e3eeb2f5fd0f377aaaddf97ae9e3bb0e7caf9e314d34e0d0b354419",
-    "notes":  "Atualização mais confiável: se a internet, o antivírus ou o provedor bloquear um caminho, o Forge tenta outros sozinho e repete em 5 minutos. A etiqueta ao lado da versão agora é clicável: confere de novo na hora e mostra o motivo quando não consegue."
+    "version":  "3.1.13",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.1.13/Forge.exe",
+    "sha256":  "0dff7a15a5a08465d58f7d6ef4ddff61a31286337e915a399f8ccc401190240c",
+    "notes":  "Vídeos agendados pelo Forge agora aparecem como Agendado, com a data, em vez de Finalizado. O chat entende melhor quando você pede para refazer um vídeo com base no áudio, sem confundir com pedido de narração. Sua Cidade: as cores do perfil dos funcionários aparecem para escolher, com novas opções de roupa e sapatos, e a barra do topo mostra o limite do plano (5 horas e semana) do Claude Code, do Codex e do Antigravity, com o horário em que zera."
 }
