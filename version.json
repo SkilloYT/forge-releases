@@ -1,6 +1,6 @@
 {
-    "version":  "3.1.11",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.1.11/Forge.exe",
-    "sha256":  "7fac845cca7593e110013c12efe2f76f3b534128a3f16d660e7b892a058bd36a",
-    "notes":  "Menu na ordem do fluxo de trabalho: Visão geral, Pesquisar, Produzir, Publicar e vender. O Studio IA subiu para o bloco Produzir e o Postador foi para o final. Cards: não balançam mais ao passar o mouse, só dão um leve zoom."
+    "version":  "3.1.12",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.1.12/Forge.exe",
+    "sha256":  "4d5f5c307e3eeb2f5fd0f377aaaddf97ae9e3bb0e7caf9e314d34e0d0b354419",
+    "notes":  "Atualização mais confiável: se a internet, o antivírus ou o provedor bloquear um caminho, o Forge tenta outros sozinho e repete em 5 minutos. A etiqueta ao lado da versão agora é clicável: confere de novo na hora e mostra o motivo quando não consegue."
 }
