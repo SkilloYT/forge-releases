@@ -1,6 +1,6 @@
 {
-    "version":  "3.1.14",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.1.14/Forge.exe",
-    "sha256":  "4ad343b5c06cda9bf19baefbe904854ce6415b4bf58620fb79d6fad6169b887b",
-    "notes":  "Correção no render do Remotion: em vídeos com nome longo, o render parava logo no começo com a mensagem \"Failed to launch the browser process\". Agora o Forge resolve isso sozinho, sem precisar renomear o vídeo nem mudar a pasta de lugar. Basta atualizar e mandar renderizar de novo."
+    "version":  "3.1.15",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.1.15/Forge.exe",
+    "sha256":  "2a7397d50604f3f8dc703dc9c320b479a1061582b241f2057d9b0a91c1c30294",
+    "notes":  "Log de erros completo: quando algo falha, o log agora traz o motivo, e no render mostra também onde parou e as últimas linhas do programa. O aviso de falha na tela já diz o motivo. No fim do render, o painel do Studio mostra um aviso claro em português, com botão para abrir de novo, no lugar da mensagem em inglês que parecia erro."
 }
