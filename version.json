@@ -1,6 +1,6 @@
 {
-    "version":  "3.1.13",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.1.13/Forge.exe",
-    "sha256":  "0dff7a15a5a08465d58f7d6ef4ddff61a31286337e915a399f8ccc401190240c",
-    "notes":  "Vídeos agendados pelo Forge agora aparecem como Agendado, com a data, em vez de Finalizado. O chat entende melhor quando você pede para refazer um vídeo com base no áudio, sem confundir com pedido de narração. Sua Cidade: as cores do perfil dos funcionários aparecem para escolher, com novas opções de roupa e sapatos, e a barra do topo mostra o limite do plano (5 horas e semana) do Claude Code, do Codex e do Antigravity, com o horário em que zera."
+    "version":  "3.1.14",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.1.14/Forge.exe",
+    "sha256":  "4ad343b5c06cda9bf19baefbe904854ce6415b4bf58620fb79d6fad6169b887b",
+    "notes":  "Correção no render do Remotion: em vídeos com nome longo, o render parava logo no começo com a mensagem \"Failed to launch the browser process\". Agora o Forge resolve isso sozinho, sem precisar renomear o vídeo nem mudar a pasta de lugar. Basta atualizar e mandar renderizar de novo."
 }
