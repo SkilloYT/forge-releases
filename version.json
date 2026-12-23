@@ -1,6 +1,6 @@
 {
-    "version":  "3.1.16",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.1.16/Forge.exe",
-    "sha256":  "683bee6e80a438cefb0d9cfb107957b84fc39491ab327bb6dd02e2d3984c9366",
-    "notes":  "Prompts de thumb voltam a funcionar com o Antigravity, e as outras telas que usam essa IA ficam mais estáveis. Agora dá para gerar a thumb de novo no Flow ou no Codex. Pedir novos prompts não gera mais imagens sozinho: você confere os prompts e clica em Gerar. O log mostra o começo da resposta da IA quando ela vem fora do formato."
+    "version":  "3.1.17",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.1.17/Forge.exe",
+    "sha256":  "af0cd0ae9b85b74374e379d8c58dce8965be0199911894d5658ba4ffcb0658eb",
+    "notes":  "A trilha sonora agora entende o tom do canal: o Forge lê o roteiro, a direção visual, as referências e os documentos antes de escrever o prompt, e você pode trocar o tom ou fixar um para o canal inteiro. As respostas do Antigravity não terminam mais no meio da frase. Na Vila, cada pedido do chat vai para o cargo certo: refazer um vídeo coloca o Editor para trabalhar."
 }
