@@ -1,6 +1,6 @@
 {
-    "version":  "3.1.15",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.1.15/Forge.exe",
-    "sha256":  "2a7397d50604f3f8dc703dc9c320b479a1061582b241f2057d9b0a91c1c30294",
-    "notes":  "Log de erros completo: quando algo falha, o log agora traz o motivo, e no render mostra também onde parou e as últimas linhas do programa. O aviso de falha na tela já diz o motivo. No fim do render, o painel do Studio mostra um aviso claro em português, com botão para abrir de novo, no lugar da mensagem em inglês que parecia erro."
+    "version":  "3.1.16",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.1.16/Forge.exe",
+    "sha256":  "683bee6e80a438cefb0d9cfb107957b84fc39491ab327bb6dd02e2d3984c9366",
+    "notes":  "Prompts de thumb voltam a funcionar com o Antigravity, e as outras telas que usam essa IA ficam mais estáveis. Agora dá para gerar a thumb de novo no Flow ou no Codex. Pedir novos prompts não gera mais imagens sozinho: você confere os prompts e clica em Gerar. O log mostra o começo da resposta da IA quando ela vem fora do formato."
 }
