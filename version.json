@@ -1,6 +1,6 @@
 {
-    "version":  "3.1.17",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.1.17/Forge.exe",
-    "sha256":  "af0cd0ae9b85b74374e379d8c58dce8965be0199911894d5658ba4ffcb0658eb",
-    "notes":  "A trilha sonora agora entende o tom do canal: o Forge lê o roteiro, a direção visual, as referências e os documentos antes de escrever o prompt, e você pode trocar o tom ou fixar um para o canal inteiro. As respostas do Antigravity não terminam mais no meio da frase. Na Vila, cada pedido do chat vai para o cargo certo: refazer um vídeo coloca o Editor para trabalhar."
+    "version":  "3.1.18",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.1.18/Forge.exe",
+    "sha256":  "52ba38097b6b988c5fc2452175626fe0984fa15a4d8873785674d7b286954859",
+    "notes":  "Render mais rápido e sem travas: um pedido simples de render no chat começa direto, sem esperar a IA. O app entende o pedido mesmo com erro de digitação e pergunta quando tiver dúvida. Dá para renderizar só um capítulo ou um trecho. O Auditor não cancela mais o render quando a IA dele está sem cota: ele tenta com a IA do chat e, se não der, mostra o motivo e deixa você decidir."
 }
