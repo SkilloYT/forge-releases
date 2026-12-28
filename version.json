@@ -1,6 +1,6 @@
 {
-    "version":  "3.1.18",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.1.18/Forge.exe",
-    "sha256":  "52ba38097b6b988c5fc2452175626fe0984fa15a4d8873785674d7b286954859",
-    "notes":  "Render mais rápido e sem travas: um pedido simples de render no chat começa direto, sem esperar a IA. O app entende o pedido mesmo com erro de digitação e pergunta quando tiver dúvida. Dá para renderizar só um capítulo ou um trecho. O Auditor não cancela mais o render quando a IA dele está sem cota: ele tenta com a IA do chat e, se não der, mostra o motivo e deixa você decidir."
+    "version":  "3.1.19",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.1.19/Forge.exe",
+    "sha256":  "e0eec3ec88c08539b8fc14ae7579e2f43135747a2e5b4b60314a348c355682fa",
+    "notes":  "Áudio direto na pasta do vídeo: em qualquer aba de vozes, escolha o vídeo e o roteiro, ajuste velocidade e tom e gere; o áudio e as legendas já ficam na pasta certa. Trilha sonora com a cara do vídeo: o prompt da música segue a história e o tom de cada vídeo, com a explicação na tela. Render: Shorts já saem com o nome certo e o Postador encontra o arquivo. Capas: a escolha não se perde mais ao minimizar. Studio do Remotion abre no vídeo certo. Flow Music: correção do login que era pedido de novo. Cidade em HD, com moradores, bichos e carros nas ruas."
 }
