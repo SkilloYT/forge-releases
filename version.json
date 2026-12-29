@@ -1,6 +1,6 @@
 {
-    "version":  "3.1.19",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.1.19/Forge.exe",
-    "sha256":  "e0eec3ec88c08539b8fc14ae7579e2f43135747a2e5b4b60314a348c355682fa",
-    "notes":  "Áudio direto na pasta do vídeo: em qualquer aba de vozes, escolha o vídeo e o roteiro, ajuste velocidade e tom e gere; o áudio e as legendas já ficam na pasta certa. Trilha sonora com a cara do vídeo: o prompt da música segue a história e o tom de cada vídeo, com a explicação na tela. Render: Shorts já saem com o nome certo e o Postador encontra o arquivo. Capas: a escolha não se perde mais ao minimizar. Studio do Remotion abre no vídeo certo. Flow Music: correção do login que era pedido de novo. Cidade em HD, com moradores, bichos e carros nas ruas."
+    "version":  "3.2.0",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.2.0/Forge.exe",
+    "sha256":  "e217d9f920fa6230c22190088e287634e4b1dfa06e69315155041fcfa5ed551c",
+    "notes":  "🧪 NOVIDADES EM FASE BETA: ainda podem falhar e vão melhorar nas próximas versões.\n\n🎭 Canal de Novelinha: crie séries com personagens fixos, com história, elenco, capítulos, cenas com fala e hook de abertura. São 32 gêneros e 5 visuais.\n👥 Personagens que se repetem: crie a ficha do personagem, do cenário ou do objeto uma vez e use nas cenas geradas no Flow.\n🗣 Uma voz para cada personagem: a IA marca quem fala, você escolhe as vozes e tudo sai em um áudio só, com as legendas.\n🎬 Várias contas no Flow e o Muse, da Meta: escolha o que cada conta gera; no limite, o Forge passa para a próxima.\n💬 Studio: a legenda acompanha o clipe quando você corta ou move.\n🎙 Aviso de narração: em qualquer tela, veja se o áudio está sendo narrado, esperando a sua resposta ou pronto.\n🔧 Correção: abrir o Forge duas vezes podia impedir a geração de imagens e vídeos."
 }
