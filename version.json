@@ -1,6 +1,6 @@
 {
-    "version":  "3.2.0",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.2.0/Forge.exe",
-    "sha256":  "e217d9f920fa6230c22190088e287634e4b1dfa06e69315155041fcfa5ed551c",
-    "notes":  "🧪 NOVIDADES EM FASE BETA: ainda podem falhar e vão melhorar nas próximas versões.\n\n🎭 Canal de Novelinha: crie séries com personagens fixos, com história, elenco, capítulos, cenas com fala e hook de abertura. São 32 gêneros e 5 visuais.\n👥 Personagens que se repetem: crie a ficha do personagem, do cenário ou do objeto uma vez e use nas cenas geradas no Flow.\n🗣 Uma voz para cada personagem: a IA marca quem fala, você escolhe as vozes e tudo sai em um áudio só, com as legendas.\n🎬 Várias contas no Flow e o Muse, da Meta: escolha o que cada conta gera; no limite, o Forge passa para a próxima.\n💬 Studio: a legenda acompanha o clipe quando você corta ou move.\n🎙 Aviso de narração: em qualquer tela, veja se o áudio está sendo narrado, esperando a sua resposta ou pronto.\n🔧 Correção: abrir o Forge duas vezes podia impedir a geração de imagens e vídeos."
+    "version":  "3.2.1",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v3.2.1/Forge.exe",
+    "sha256":  "21cb064e49c6cb64049ab4ab56ecae7326a07ca14733bc079eb9cddc27bec81c",
+    "notes":  "🧪 NOVIDADE EM FASE BETA: ainda pode falhar e vai melhorar nas próximas versões.\n\n🌐 Vozes do ai33.pro: ElevenLabs, MiniMax, Fish Audio e Microsoft Edge em uma conta só, paga por créditos. Ouça a prévia e salve uma voz para cada canal.\n🎤 Clone da sua voz com até 30 segundos de áudio.\n💬 A narração já sai com as 3 legendas, pela tela, pelo chat ou pela Rotina.\n💳 Saldo e custo estimado antes de narrar. Os créditos são comprados no site do ai33.pro, que informa que não há reembolso. As vozes grátis do Hub 1000+ continuam no Forge.\n🔧 Correção: os botões do topo da tela de Vozes não ficam mais cortados."
 }
