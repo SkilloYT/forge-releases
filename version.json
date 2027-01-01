@@ -1,6 +1,6 @@
 {
-    "version":  "4.0.0",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v4.0.0/Forge.exe",
-    "sha256":  "182428842cb9c7e92469c5fa44ef0c9759e120da8e371195953ae6d50d0bbffc",
-    "notes":  "🧪 A CENA 3D ESTÁ EM FASE BETA: ainda pode falhar e vai melhorar nas próximas versões.\n\n🎥 Cena 3D dentro do Forge: monte cenas com pessoas, veículos, lugares e câmera e veja o movimento na hora, sem gastar crédito. Também dá para descrever a cena e a IA monta.\n🦁 Animais e dinossauros que se movem: leões, cavalo, T-rex, velociraptor, carnotauro, alossauro e giganotossauro. Viking e cavaleiro, por enquanto só parados e andando.\n🎞️ Câmeras de cinema prontas e um botão que cria 5 tomadas da mesma cena.\n🎯 Vídeo-guia com o pedido pronto para Kling, Seedance, Veo no Flow, Wan e LTX.\n🎬 Leve a cena para o Remotion ou o HyperFrames e edite por cima.\n🔧 Correção no Google Flow: se o modelo de vídeo escolhido não existir na sua conta, o Forge avisa e mostra quais estão disponíveis. Ajuste na troca para o modo vídeo nas contas Ultra."
+    "version":  "4.0.1",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v4.0.1/Forge.exe",
+    "sha256":  "cc0654e4db654d043a3f1a7012b473e7c6bfe7b5ce3178567ba98ecef9be92f0",
+    "notes":  "Correção: vídeos no Google Flow. O Forge agora entende a tela nova do Flow, com o botão Animar, que aparece em algumas contas.\nNovo: botão Limpar cache em Configurações gerais. Libera espaço no PC sem apagar canais, projetos nem logins.\nSe o Flow ainda falhar, o log de erro agora mostra o motivo. Use o botão Enviar log."
 }
