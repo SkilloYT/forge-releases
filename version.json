@@ -1,6 +1,6 @@
 {
-    "version":  "4.0.1",
-    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v4.0.1/Forge.exe",
-    "sha256":  "cc0654e4db654d043a3f1a7012b473e7c6bfe7b5ce3178567ba98ecef9be92f0",
-    "notes":  "Correção: vídeos no Google Flow. O Forge agora entende a tela nova do Flow, com o botão Animar, que aparece em algumas contas.\nNovo: botão Limpar cache em Configurações gerais. Libera espaço no PC sem apagar canais, projetos nem logins.\nSe o Flow ainda falhar, o log de erro agora mostra o motivo. Use o botão Enviar log."
+    "version":  "4.0.2",
+    "url":  "https://github.com/SkilloYT/forge-releases/releases/download/v4.0.2/Forge.exe",
+    "sha256":  "4b6b0209b5df5fcdd2a2aa89fd59ab590bae37591737fdf29e13b29b229bfaf7",
+    "notes":  "Correção: vídeos e imagens no Google Flow em contas Ultra. O Flow mudou a tela dessas contas; agora o Forge ajusta a opção sozinho antes de gerar."
 }
